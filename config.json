@@ -1,0 +1,20 @@
+{
+  "assets": "hachiware_office_pet_eink",
+  "font": "assets/fonts/ZCOOLKuaiLe-Regular.ttf",
+  "fallback_font": "C:/Windows/Fonts/msyh.ttc",
+  "japanese_font": "assets/fonts/ZenMaruGothic-Medium.ttf",
+  "japanese_enabled": true,
+  "credentials": "设备密钥&信息.txt",
+  "task_key": "",
+  "signature": "",
+  "workdays": [0, 1, 2, 3, 4],
+  "date_overrides": {},
+  "morning_start": "09:00",
+  "lunch_start": "12:00",
+  "afternoon_start": "13:30",
+  "leaving_start": "17:45",
+  "work_end": "18:00",
+  "rotation_minutes": 30,
+  "reminder_minutes": 10,
+  "reminders": {"10:00": "04_water", "11:00": "06_look_far", "14:30": "04_water", "15:30": "05_stretch", "16:30": "04_water"}
+}

@@ -1,0 +1,12 @@
+设备密钥*
+*密钥*.txt
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+runtime/
+output/
+*.zip
+/AGENTS.md
+/SELF_TEST.md

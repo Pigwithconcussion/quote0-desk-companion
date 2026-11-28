@@ -1,0 +1,1 @@
+"""Hachiware office companion controller."""
