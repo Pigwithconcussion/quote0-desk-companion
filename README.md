@@ -4,6 +4,16 @@
 
 这是一个用 Python 驱动的 Quote/0 墨水屏桌面陪伴项目。小八会随工作日作息切换画面，提醒喝水、伸展和远眺，也可以展示即时或预约留言。Pillow 生成 296×152 的 1 位黑白 PNG，SQLite 保存留言与推送状态，Dot. 图片 API 将画面提交到设备。
 
+## 墨水屏画廊
+
+| 日常场景 | 提醒与留言 |
+| --- | --- |
+| ![小八挥手打招呼](docs/screens/01_morning.png)<br>早上好 | ![小八举起水杯](docs/screens/04_water.png)<br>喝水提醒 |
+| ![小八捧着一朵花](docs/screens/03_idle.png)<br>桌边陪伴 | ![小八坐在午饭前](docs/screens/07_lunch.png)<br>午饭时间 |
+| ![小八趴着午睡](docs/screens/08_nap.png)<br>午休时间 | ![小八拿着一封信](docs/screens/13_letter.png)<br>留言示例 |
+
+[浏览全部 14 张 296×152 黑白画面](docs/screens/)
+
 ## 功能
 
 - **日常陪伴**有 12 个场景，覆盖迎接、工作、午饭、午休、下班和休息日。工作画面约每 30 分钟切换，提醒默认展示 10 分钟。

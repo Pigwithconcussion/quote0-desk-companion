@@ -4,6 +4,16 @@
 
 A Python desk companion for the Quote/0 e-ink display. Hachiware changes scenes with the workday, reminds you to drink water, stretch, and rest your eyes, and displays one-off or scheduled messages. Pillow renders 296 × 152 one-bit PNGs, SQLite stores messages and submission state, and the Dot. Image API sends frames to the device.
 
+## E-ink gallery
+
+| Everyday scenes | Reminders and notes |
+| --- | --- |
+| ![Hachiware waving hello](docs/screens/01_morning.png)<br>Good morning | ![Hachiware holding up a cup](docs/screens/04_water.png)<br>Water break |
+| ![Hachiware holding a flower](docs/screens/03_idle.png)<br>Desk companion | ![Hachiware sitting down to lunch](docs/screens/07_lunch.png)<br>Lunch break |
+| ![Hachiware resting at the desk](docs/screens/08_nap.png)<br>Afternoon nap | ![Hachiware holding an envelope](docs/screens/13_letter.png)<br>Example note |
+
+[Browse all 14 monochrome 296 × 152 screens](docs/screens/)
+
 ## Features
 
 - **Workday scenes** — Twelve scenes cover greetings, work, lunch, naps, and downtime. Work scenes rotate roughly every 30 minutes and reminders last 10 minutes by default.
